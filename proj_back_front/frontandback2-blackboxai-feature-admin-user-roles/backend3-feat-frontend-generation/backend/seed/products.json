@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Classic White T-Shirt",
+    "description": "A comfortable and stylish white t-shirt made from 100% cotton.",
+    "price": 19.99,
+    "category": "T-Shirts",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["White", "Black", "Grey"],
+    "stock": 100,
+    "imageUrl": "https://example.com/images/classic-white-tshirt.jpg"
+  },
+  {
+    "name": "Blue Denim Jeans",
+    "description": "Classic blue denim jeans with a slim fit design.",
+    "price": 49.99,
+    "category": "Jeans",
+    "sizes": ["28", "30", "32", "34", "36"],
+    "colors": ["Blue"],
+    "stock": 50,
+    "imageUrl": "https://example.com/images/blue-denim-jeans.jpg"
+  },
+  {
+    "name": "Red Hoodie",
+    "description": "Warm and cozy red hoodie with front pockets.",
+    "price": 39.99,
+    "category": "Hoodies",
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Red", "Black"],
+    "stock": 75,
+    "imageUrl": "https://example.com/images/red-hoodie.jpg"
+  },
+  {
+    "name": "Black Leather Jacket",
+    "description": "Stylish black leather jacket with zipper closure.",
+    "price": 129.99,
+    "category": "Jackets",
+    "sizes": ["M", "L", "XL"],
+    "colors": ["Black"],
+    "stock": 20,
+    "imageUrl": "https://example.com/images/black-leather-jacket.jpg"
+  },
+  {
+    "name": "Summer Floral Dress",
+    "description": "Lightweight floral dress perfect for summer days.",
+    "price": 59.99,
+    "category": "Dresses",
+    "sizes": ["S", "M", "L"],
+    "colors": ["Floral"],
+    "stock": 40,
+    "imageUrl": "https://example.com/images/summer-floral-dress.jpg"
+  }
+]
